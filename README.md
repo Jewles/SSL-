@@ -13,8 +13,8 @@
 示例：
 
 ```bash
-./ssl_check.sh 121.40.97.229 fabu.go2.cn
-./ssl_check.sh 192.168.1.10 tapi.ximgs.net
+./ssl_check.sh ip 域名
+./ssl_check.sh ip 域名
 ```
 
 ### 2. 循环交互模式
